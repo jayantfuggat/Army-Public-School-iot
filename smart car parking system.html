@@ -1,0 +1,244 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Smart Parking System - Army Public School</title>
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+      font-family: 'Poppins', sans-serif;
+    }
+
+    body {
+      background-color: #ffffff;
+      color: #222;
+      line-height: 1.6;
+      overflow-x: hidden;
+    }
+
+    header {
+      background-color: #ff0000;
+      color: white;
+      text-align: center;
+      padding: 40px 20px;
+      animation: fadeIn 1.5s ease-in-out;
+    }
+
+    header h1 {
+      font-size: 2.5em;
+      letter-spacing: 1px;
+      word-wrap: break-word;
+    }
+
+    header p {
+      font-size: 1.1em;
+      margin-top: 10px;
+      opacity: 0.9;
+    }
+
+    section {
+      max-width: 1000px;
+      margin: 40px auto;
+      padding: 20px;
+      border-left: 5px solid #62f400;
+      background: #f9f9f9;
+      border-radius: 10px;
+      box-shadow: 0 0 15px rgba(0,0,0,0.1);
+      animation: slideUp 1s ease;
+      transition: transform 0.3s ease;
+    }
+
+    section:hover {
+      transform: scale(1.02);
+    }
+
+    section h2 {
+      color: #0b3d91;
+      margin-bottom: 10px;
+      font-size: 1.8em;
+    }
+
+    section p, section ul {
+      font-size: 1.05em;
+      text-align: justify;
+    }
+
+    section ul {
+      margin-left: 20px;
+      margin-top: 10px;
+    }
+
+    footer {
+      background-color: #0b3d91;
+      color: white;
+      text-align: center;
+      padding: 20px;
+      margin-top: 40px;
+      animation: fadeIn 2s ease;
+      font-size: 0.95em;
+    }
+
+    .image-placeholder {
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      width: 100%;
+      height: 300px;
+      background-color: #ddd;
+      border: 2px dashed #aaa;
+      border-radius: 10px;
+      margin-top: 20px;
+      overflow: hidden;
+    }
+
+    .image-placeholder img {
+      width: 80%;
+      height: auto;
+      object-fit: contain;
+      border-radius: 10px;
+      transition: transform 0.3s ease, opacity 0.5s ease;
+      opacity: 0.95;
+    }
+
+    .image-placeholder img:hover {
+      transform: scale(1.05);
+      opacity: 1;
+    }
+
+    @keyframes fadeIn {
+      from { opacity: 0; }
+      to { opacity: 1; }
+    }
+
+    @keyframes slideUp {
+      from { transform: translateY(40px); opacity: 0; }
+      to { transform: translateY(0); opacity: 1; }
+    }
+
+    /* ✅ Responsive Design */
+    @media (max-width: 768px) {
+      header {
+        padding: 25px 10px;
+      }
+      header h1 {
+        font-size: 1.8em;
+        line-height: 1.3;
+      }
+      header p {
+        font-size: 1em;
+      }
+      section {
+        margin: 20px 10px;
+        padding: 15px;
+      }
+      section h2 {
+        font-size: 1.5em;
+      }
+      .image-placeholder {
+        height: 220px;
+      }
+      .image-placeholder img {
+        width: 90%;
+      }
+      footer {
+        font-size: 0.85em;
+        padding: 15px;
+      }
+    }
+
+    @media (max-width: 480px) {
+      header h1 {
+        font-size: 1.5em;
+      }
+      header p {
+        font-size: 0.95em;
+      }
+      section h2 {
+        font-size: 1.3em;
+      }
+      .image-placeholder {
+        height: 180px;
+      }
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <h1>Smart Parking System</h1>
+    <p><strong>ARMY PUBLIC SCHOOL</strong>, Agra Cantt</p>
+  </header>
+
+  <section>
+    <h2>About the Project</h2>
+    <p>The Smart Parking System is an innovative IoT-based project that helps in managing parking spaces efficiently. It detects available parking spots using sensors and guides drivers accordingly. This reduces waiting time, traffic congestion, and fuel wastage, while contributing to smarter and greener urban infrastructure.</p>
+  </section>
+
+  <section>
+    <h2>Working Principle</h2>
+    <p>Our Smart Parking System works with the help of ultrasonic sensors that identify whether a parking slot is occupied or vacant. The microcontroller processes this data and updates it on an LCD or mobile app interface. With cloud integration, data can be monitored in real-time, making parking smarter, quicker, and more reliable.</p>
+
+    <div class="image-placeholder">
+      <img src="car parking.jpg" alt="Smart Parking System Diagram">
+    </div>
+  </section>
+
+  <section>
+    <h2>Components Used</h2>
+    <ul>
+      <li>Arduino Uno / ESP32 Microcontroller</li>
+      <li>Ultrasonic Sensors for vehicle detection</li>
+      <li>LED Indicators for slot status</li>
+      <li>LCD Display Module</li>
+      <li>Jumper Wires and Breadboard</li>
+      <li>Power Supply Unit</li>
+      <li>IoT Platform for Cloud Integration</li>
+    </ul>
+  </section>
+
+  <section>
+    <h2>Advantages</h2>
+    <ul>
+      <li>Reduces time spent in finding parking spots</li>
+      <li>Decreases fuel consumption and pollution</li>
+      <li>Improves parking management efficiency</li>
+      <li>Minimizes human effort and errors</li>
+      <li>Supports the vision of smart cities</li>
+    </ul>
+  </section>
+
+  <section>
+    <h2>Conclusion</h2>
+    <p>This project represents how innovation and IoT can make urban living easier. The Smart Parking System is a step toward smart city development and demonstrates how technology can be used to create sustainable, efficient, and eco-friendly solutions — a proud initiative by <strong>Army Public School, Agra Cantt</strong>.</p>
+  </section>
+
+  <footer>
+    <p>&copy; 2025 Army Public School, Agra Cantt | All Rights Reserved</p>
+  </footer>
+
+  <script>
+    // Section animation on scroll
+    const sections = document.querySelectorAll('section');
+    const observer = new IntersectionObserver(entries => {
+      entries.forEach(entry => {
+        if (entry.isIntersecting) {
+          entry.target.style.animation = 'slideUp 1s ease forwards';
+        }
+      });
+    }, { threshold: 0.3 });
+    sections.forEach(section => observer.observe(section));
+
+    // Image fade-in on load
+    const img = document.querySelector('.image-placeholder img');
+    img.style.opacity = '0';
+    window.addEventListener('load', () => {
+      setTimeout(() => {
+        img.style.transition = 'opacity 1.5s ease';
+        img.style.opacity = '1';
+      }, 500);
+    });
+  </script>
+</body>
+</html>
